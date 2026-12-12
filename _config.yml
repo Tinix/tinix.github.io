@@ -2,7 +2,7 @@ title: "Tinix's different point of view."
 author: Daniel Tinivella
 description: >-
   Daniel Tinivella. Software engineer focused on Elixir/Phoenix, Linux and FreeBSD.
-url: "https://tinix.github.io"
+url: "https://danieltinivella.dev"
 markdown: kramdown
 kramdown:
   input: GFM
