@@ -1,4 +1,5 @@
 ---
+image: /images/ruby.png
 title: Ruby Debugging Select Blocks
 layout: post
 date: '2023-02-06 21:23:05'

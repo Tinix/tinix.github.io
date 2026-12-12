@@ -1,19 +1,10 @@
 ---
 layout: default
-include: comments
 ---
-
-<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
-
-  <header class="post-header">
-    <h1 class="post-title" itemprop="name headline">{{ page.title | escape }}</h1>
-  </header>
-
-  <div class="post-content" itemprop="articleBody">
-    {{ content }}
-        {% include comments.html %}
-
-
-  </div>
-
+<article class="article">
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>
+{% if page.image %}<img class="lead" src="{{ page.image }}" alt="">{% endif %}
+{{ content }}
+{% include comments.html %}
 </article>
