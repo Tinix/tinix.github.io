@@ -5,7 +5,7 @@ title_es: 'Zyphor: de vuelta con mi propio lenguaje'
 date: '2026-12-08 12:00:00 -0300'
 categories: zig
 tags: [zig, zyphor, compilers, lexer, opensource]
-image: /images/zyphor.png
+image: /images/zyphor-logo.png
 excerpt: "Zyphor is my experimental programming language, written in Zig. The REPL now turns what you type into tokens."
 bilingual: true
 comments: true
