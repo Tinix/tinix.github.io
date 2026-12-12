@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Jekyll v{{ jekyll.version }}">
 <title>{% if page.title %}{{ page.title | escape }} — {{ site.author }}{% else %}{{ site.author }} — Software Engineer{% endif %}</title>
 <meta name="description" content="{% if page.layout == 'post' %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}{% else %}{{ site.description | strip_newlines | escape }}{% endif %}">
 <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
