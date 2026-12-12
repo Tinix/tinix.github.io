@@ -5,7 +5,7 @@ title_es: 'Raster: un editor de texto modal escrito en Rust'
 date: '2026-11-14 12:00:00 -0300'
 categories: rust
 tags: [rust, raster, editor, lua, vim]
-image: /images/raster.png
+image: /images/raster-logo.png
 excerpt: "I started Raster, my own modal text editor: written in Rust, configured with Lua, with Vim-style editing."
 bilingual: true
 comments: true
