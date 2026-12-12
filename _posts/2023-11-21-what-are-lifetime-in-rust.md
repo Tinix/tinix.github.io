@@ -1,4 +1,5 @@
 ---
+image: /images/rust_terminal.png
 title: What is lifetime in Rust
 layout: post
 date: '2023-11-21 00:29:15'

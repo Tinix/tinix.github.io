@@ -1,1 +1,1 @@
-Sitemap: http://http://danieltinivella.com/feed.xml
+Sitemap: https://tinix.github.io/feed.xml

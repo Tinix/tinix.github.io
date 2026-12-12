@@ -1,54 +1,30 @@
 ---
 layout: default
 ---
-<!-- Latest compiled and minified CSS -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-
-<!-- Optional theme -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css" integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp" crossorigin="anonymous">
-
-<!-- Latest compiled and minified JavaScript -->
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
-<!-- This loops through the paginated posts -->
-
-  <script id="dsq-count-scr" src="//tinixgit.disqus.com/count.js" async></script>
-
-{% for post in paginator.posts %}
-  <h1><a href="{{ post.url }}">{{ post.title }}</a></h1>
-  <p class="author">
-    <span class="date">{{ post.date }}</span>
-  </p>
-  <div class="content">
-    {{ post.content }}
-  </div>
-{% endfor %}
-<br>
-<!--Pagination links  -->
-{% if paginator.total_pages > 1 %}
-<div class="btn btn-default">
-  {% if paginator.previous_page %}
-  <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">&laquo; Prev</a>
-  {% else %}
-  <span>&laquo; Prev</span>
-  {% endif %}
-
-  {% for page in (1..paginator.total_pages) %}
-  {% if page == paginator.page %}
-  <em>{{ page }}</em>
-  {% elsif page == 1 %}
-  <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}">{{ page }}</a>
-  {% else %}
-  <a href="{{ site.paginate_path | prepend: site.baseurl | replace: '//', '/' | replace: ':num', page }}">{{ page }}</a>
-  {% endif %}
-  {% endfor %}
-
-  {% if paginator.next_page %}
-  <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}">Next &raquo;</a>
-  {% else %}
-  <span>Next &raquo;</span>
-  {% endif %}
+<section class="hello">
+<div>
+<h1>Hello 👋, my name is {{ site.author }}.</h1>
+<p>Also known as Tinix. I build software with Elixir and run Linux and FreeBSD servers. This is where I write down what I learn.</p>
+<p class="actions"><a class="button" href="https://tinixtech.com/">Work with me</a><a class="button ghost" href="#posts">Read the blog</a></p>
 </div>
-{% endif %}
-<br>
-<hr>
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
+<img class="avatar" src="/images/tinix1.jpg" alt="{{ site.author }}">
+</section>
+<section class="cards" aria-label="Featured posts">
+{% for post in site.posts limit:3 %}{% include card.html post=post %}{% endfor %}
+</section>
+<h2>Topics</h2>
+<ul class="topics">
+{% assign cats = "ruby,elixir,rust,freebsd,jekyll,emacs" | split: "," %}
+{% for c in cats %}{% if site.categories[c] %}<li><a href="#t-{{ c }}"><strong>{{ c }}</strong><span>{{ site.categories[c].size }} posts</span></a></li>{% endif %}{% endfor %}
+</ul>
+<h2 id="posts">All posts</h2>
+<div class="list">
+{% for post in site.posts offset:3 %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>
+{% endfor %}
+</div>
+<h2>By topic</h2>
+{% for c in cats %}{% if site.categories[c] %}<details id="t-{{ c }}"><summary>{{ c }}</summary><div class="list">{% for post in site.categories[c] %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>{% endfor %}</div></details>{% endif %}{% endfor %}
+<script>
+function openTopic(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}}
+addEventListener('hashchange',openTopic);openTopic();
+</script>

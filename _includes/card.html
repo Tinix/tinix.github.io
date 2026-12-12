@@ -1,0 +1,7 @@
+<article class="card">
+<a class="thumb t-{{ include.post.categories | first }}" href="{{ include.post.url }}" tabindex="-1" aria-hidden="true">{% if include.post.image %}<img src="{{ include.post.image }}" alt="">{% else %}<span>{{ include.post.categories | first }}</span>{% endif %}</a>
+<p class="tag">{{ include.post.categories | first }}</p>
+<h3><a href="{{ include.post.url }}">{{ include.post.title }}</a></h3>
+<p class="excerpt">{{ include.post.excerpt | strip_html | truncate: 130 }}</p>
+<p class="meta">{{ include.post.date | date: "%B %-d, %Y" }}</p>
+</article>
