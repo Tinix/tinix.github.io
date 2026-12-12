@@ -5,6 +5,7 @@ title_es: '2003: el sombrero rojo'
 date: '2003-01-31 12:00:00 -0300'
 categories: linux
 tags: [linux, redhat, sysadmin, buenosaires]
+image: /images/redhat-shadowman.png
 excerpt: "Linux operator and administrator in Buenos Aires, and trying out Red Hat Linux."
 bilingual: true
 retro: true
