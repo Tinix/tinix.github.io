@@ -6,6 +6,7 @@ layout: default
 <p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>
 {% if page.tags.size > 0 %}<ul class="tags">{% for t in page.tags %}<li>#{{ t }}</li>{% endfor %}</ul>{% endif %}
 {% if page.image %}<img class="lead" src="{{ page.image }}" alt="">{% endif %}
+{% if page.archive %}<p class="meta">From my old blog, The Flesh Resources. Lightly edited.</p>{% endif %}
 {{ content }}
 {% include comments.html %}
 </article>
