@@ -7,6 +7,7 @@ layout: default
 {% if page.tags.size > 0 %}<ul class="tags">{% for t in page.tags %}<li>#{{ t }}</li>{% endfor %}</ul>{% endif %}
 {% if page.image %}<img class="lead" src="{{ page.image }}" alt="">{% endif %}
 {% if page.archive %}{% if page.original_lang == "it" %}<p class="meta"><span data-i18n="en">From my old blog, The Flesh Resources. Translated from Italian.</span><span data-i18n="es">De mi blog viejo, The Flesh Resources. Traducido del italiano.</span></p>{% else %}<p class="meta"><span data-i18n="en">From my old blog, The Flesh Resources. Lightly edited.</span><span data-i18n="es">De mi blog viejo, The Flesh Resources. Con retoques menores.</span></p>{% endif %}{% endif %}
+{% if page.retro %}<p class="meta"><span data-i18n="en">Looking back: written in 2026.</span><span data-i18n="es">Mirando atrás: escrito en 2026.</span></p>{% endif %}
 {{ content }}
 {% include comments.html %}
 </article>
