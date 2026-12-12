@@ -15,7 +15,8 @@ layout: default
 <h2>Topics</h2>
 <ul class="topics">
 {% assign cats = "ruby,elixir,rust,freebsd,jekyll,emacs" | split: "," %}
-{% for c in cats %}{% if site.categories[c] %}<li><a href="#t-{{ c }}"><strong>{{ c }}</strong><span>{{ site.categories[c].size }} posts</span></a></li>{% endif %}{% endfor %}
+{% for c in cats %}{% assign key = c | prepend: " " | append: " " %}{% assign count = 0 %}{% for post in site.posts %}{% assign words = post.categories | join: " " | downcase | replace: ",", " " | replace: ".", " " | prepend: " " | append: " " %}{% if words contains key %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}<li><a href="#t-{{ c }}"><strong>{{ c }}</strong><span>{{ count }} posts</span></a></li>
+{% endfor %}
 </ul>
 <h2 id="posts">All posts</h2>
 <div class="list">
@@ -23,7 +24,8 @@ layout: default
 {% endfor %}
 </div>
 <h2>By topic</h2>
-{% for c in cats %}{% if site.categories[c] %}<details id="t-{{ c }}"><summary>{{ c }}</summary><div class="list">{% for post in site.categories[c] %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>{% endfor %}</div></details>{% endif %}{% endfor %}
+{% for c in cats %}{% assign key = c | prepend: " " | append: " " %}<details id="t-{{ c }}"><summary>{{ c }}</summary><div class="list">{% for post in site.posts %}{% assign words = post.categories | join: " " | downcase | replace: ",", " " | replace: ".", " " | prepend: " " | append: " " %}{% if words contains key %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>{% endif %}{% endfor %}</div></details>
+{% endfor %}
 <script>
 function openTopic(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}}
 addEventListener('hashchange',openTopic);openTopic();
