@@ -13,7 +13,7 @@ comments: true
 
 <div data-i18n="en" markdown="1">
 
-I was already programming in **Python** in 2003, working as an operator and administrator in Buenos Aires, and it stayed with me in the years that followed.
+I was already programming in **Python** in 2003, while I was in Buenos Aires, and it stayed with me in the years that followed.
 
 Something I remember from that world is a post by **Roberto Alsina**, a *silly idea to make Python popular*: **BPython**, Python with braces. You wrote a `.bpy` file marking blocks with `#{` and `#}` instead of relying only on indentation. I copied the idea on my old blog.
 
@@ -26,7 +26,7 @@ print("Hello " + name)
 </div>
 <div data-i18n="es" markdown="1">
 
-En 2003 ya programaba en **Python**, trabajando como operador y administrador en Buenos Aires, y me siguió acompañando en los años siguientes.
+En 2003 ya programaba en **Python**, cuando estuve en Buenos Aires, y me siguió acompañando en los años siguientes.
 
 Algo que me acuerdo de ese mundo es una publicación de **Roberto Alsina**, una *idea tonta para hacer famoso a Python*: **BPython**, Python con llaves. Escribías un archivo `.bpy` marcando los bloques con `#{` y `#}` en lugar de depender solo de la indentación. Yo copié la idea en mi blog viejo.
 
