@@ -14,7 +14,7 @@ layout: default
 </section>
 <h2>Topics</h2>
 <ul class="topics">
-{% assign cats = "ruby,elixir,rust,freebsd,jekyll,emacs" | split: "," %}
+{% assign cats = "ruby,elixir,rust,zig,freebsd,jekyll,emacs" | split: "," %}
 {% for c in cats %}{% assign key = c | prepend: " " | append: " " %}{% assign count = 0 %}{% for post in site.posts %}{% assign words = post.categories | join: " " | downcase | replace: ",", " " | replace: ".", " " | prepend: " " | append: " " %}{% if words contains key %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}<li><a href="#t-{{ c }}"><strong>{{ c }}</strong><span>{{ count }} posts</span></a></li>
 {% endfor %}
 </ul>
