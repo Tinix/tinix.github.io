@@ -1,4 +1,5 @@
 ---
+tags: [jekyll, ruby]
 layout: post
 title: "A silly idea to compare Jekyll vs Octopress"
 date: 2017-06-07 11:16:07 -0300

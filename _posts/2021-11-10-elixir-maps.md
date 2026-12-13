@@ -1,4 +1,5 @@
 ---
+tags: [elixir]
 title: Elixir  - Maps
 layout: post
 date: '2021-11-10 18:16:18'

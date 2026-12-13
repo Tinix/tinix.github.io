@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: Using Delayed Jobs in Rails
 layout: post
 date: '2017-09-26 09:00:40'

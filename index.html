@@ -12,21 +12,10 @@ layout: default
 <section class="cards" aria-label="Featured posts">
 {% for post in site.posts limit:3 %}{% include card.html post=post %}{% endfor %}
 </section>
-<h2>Topics</h2>
-<ul class="topics">
-{% assign cats = "ruby,elixir,rust,zig,freebsd,jekyll,emacs" | split: "," %}
-{% for c in cats %}{% assign key = c | prepend: " " | append: " " %}{% assign count = 0 %}{% for post in site.posts %}{% assign words = post.categories | join: " " | downcase | replace: ",", " " | replace: ".", " " | prepend: " " | append: " " %}{% if words contains key %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}<li><a href="#t-{{ c }}"><strong>{{ c }}</strong><span>{{ count }} posts</span></a></li>
-{% endfor %}
-</ul>
+<h2>Tags</h2>
+{% include tag-list.html %}
 <h2 id="posts">All posts</h2>
 <div class="list">
 {% for post in site.posts offset:3 %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>
 {% endfor %}
 </div>
-<h2>By topic</h2>
-{% for c in cats %}{% assign key = c | prepend: " " | append: " " %}<details id="t-{{ c }}"><summary>{{ c }}</summary><div class="list">{% for post in site.posts %}{% assign words = post.categories | join: " " | downcase | replace: ",", " " | replace: ".", " " | prepend: " " | append: " " %}{% if words contains key %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>{% endif %}{% endfor %}</div></details>
-{% endfor %}
-<script>
-function openTopic(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView();}}
-addEventListener('hashchange',openTopic);openTopic();
-</script>

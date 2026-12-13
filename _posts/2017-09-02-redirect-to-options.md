@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: redirect_to(options = {}, response_status = {}) protected
 layout: post
 date: '2017-10-02 21:25:18'

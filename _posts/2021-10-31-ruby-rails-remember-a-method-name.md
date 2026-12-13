@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: Ruby remember a method name
 layout: post
 date: '2021-10-31 01:19:49'

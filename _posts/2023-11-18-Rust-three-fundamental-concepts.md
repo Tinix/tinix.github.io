@@ -1,4 +1,5 @@
 ---
+tags: [rust]
 title: 'Rust  three fundamental concepts: ownership, borrowing, and lifetimes.'
 layout: post
 date: '2023-11-18 19:30:00'

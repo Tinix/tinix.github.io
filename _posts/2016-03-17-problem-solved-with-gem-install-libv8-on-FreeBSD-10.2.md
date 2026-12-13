@@ -1,4 +1,5 @@
 ---
+tags: [freebsd, ruby, rails]
 layout: post
 title:  "Problem solved with gem install libv8 on FreeBSD 10.2"
 date:   2016-03-12 15:22:25 -0300

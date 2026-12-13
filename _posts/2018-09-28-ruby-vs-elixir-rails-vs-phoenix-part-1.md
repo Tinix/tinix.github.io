@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails, elixir, phoenix]
 title: Ruby vs Elixir ,  Rails vs Phoenix - part 1
 layout: post
 date: '2018-09-28 16:52:56'

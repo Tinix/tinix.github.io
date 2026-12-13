@@ -1,4 +1,5 @@
 ---
+tags: [emacs, freebsd]
 layout: post
 title: Projectile makes your Emacs very fast!
 date: 2016-04-09 12:49:07 -0300

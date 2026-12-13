@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: Ruby Simple Reduce
 layout: post
 date: '2023-01-28 11:54:08'

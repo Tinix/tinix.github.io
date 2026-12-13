@@ -1,4 +1,5 @@
 ---
+tags: [linux, debian, nodejs]
 title: How to Install Latest Nodejs & NPM on Debian
 layout: post
 date: '2018-02-01 11:48:03'

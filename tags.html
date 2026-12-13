@@ -1,0 +1,12 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+<h1>Tags</h1>
+{% include tag-list.html %}
+{% for tag in site.tags %}<section id="{{ tag[0] | slugify }}">
+<h2>#{{ tag[0] }}</h2>
+<div class="list">{% for post in tag[1] %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>{% endfor %}</div>
+</section>
+{% endfor %}

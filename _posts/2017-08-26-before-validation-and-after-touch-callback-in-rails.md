@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: Before_validation and  after_touch callbacks in Rails
 layout: post
 date: '2017-09-26 09:00:40'

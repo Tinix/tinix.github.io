@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rvm]
 layout: post
 title: "RVM Setting the default Ruby"
 date: 2017-06-12 04:32:02

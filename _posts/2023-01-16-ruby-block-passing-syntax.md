@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: Ruby Block passing Syntax
 layout: post
 date: '2023-01-16 19:22:05'

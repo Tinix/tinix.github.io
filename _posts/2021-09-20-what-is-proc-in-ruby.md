@@ -1,10 +1,21 @@
 ---
-title: What is Proc in Ruby
+tags: [ruby]
+title: 'Proc vs Lambda in Ruby'
 layout: post
 date: '2021-09-20 20:39:07'
 categories: ruby
 comments: true
 ---
+
+*Based on the [official Ruby documentation for Proc](https://docs.ruby-lang.org/en/master/Proc.html).*
+
+A lambda is also a `Proc`, but it behaves differently:
+
+| | Proc | Lambda |
+|---|---|---|
+| `return` | returns from the enclosing method | returns only from the lambda |
+| Arguments | lenient: fills with `nil`, drops extras | strict: raises `ArgumentError` |
+| Created with | `proc { }`, `Proc.new { }` | `lambda { }`, `-> { }` |
 
 A Proc object is an encapsulation of a block of code, which can be stored in a local variable, passed to a method or another Proc, and can be called. Proc is an essential concept in Ruby and a core of its functional programming features.
 
@@ -54,7 +65,7 @@ proc2 = proc {|x| x**2 }
 {% endhighlight%}
 
 * Receiving a block of code into proc argument (note the &):
-* 
+
 {% highlight ruby%}
 def make_proc(&block)
   block
@@ -72,7 +83,7 @@ lambda1 = lambda {|x| x**2 }
 
 {% endhighlight%}
 
-*Use the Lambda literal syntax (also constructs a proc with lambda semantics):
+* Use the Lambda literal syntax (also constructs a proc with lambda semantics):
 
 {% highlight ruby%}
 
@@ -84,11 +95,11 @@ lambda2 = ->(x) { x**2 }
 * Procs are coming in two flavors: lambda and non-lambda (regular procs). Differences are:
 * In lambdas, return means exit from this lambda;
 
-*In regular procs, return means exit from embracing method (and will throw LocalJumpError if invoked outside the method);
+* In regular procs, return means exit from embracing method (and will throw LocalJumpError if invoked outside the method);
 
-*In lambdas, arguments are treated in the same way as in methods: strict, with ArgumentError for mismatching argument number, and no additional argument processing;
+* In lambdas, arguments are treated in the same way as in methods: strict, with ArgumentError for mismatching argument number, and no additional argument processing;
 
-*Regular procs accept arguments more generously: missing arguments are filled with nil, single Array arguments are deconstructed if the proc has multiple arguments, and there is no error raised on extra arguments
+* Regular procs accept arguments more generously: missing arguments are filled with nil, single Array arguments are deconstructed if the proc has multiple arguments, and there is no error raised on extra arguments
 
 {% highlight ruby%}
 

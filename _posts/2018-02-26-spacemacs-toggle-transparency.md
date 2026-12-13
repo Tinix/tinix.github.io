@@ -1,4 +1,5 @@
 ---
+tags: [emacs, spacemacs]
 title: spacemacs toggle-transparency
 layout: post
 date: '2018-02-26 19:01:21'
