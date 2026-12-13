@@ -8,3 +8,4 @@ kramdown:
   input: GFM
 highlighter: rouge
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]
+theme: null
