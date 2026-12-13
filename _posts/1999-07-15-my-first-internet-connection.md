@@ -1,7 +1,7 @@
 ---
 layout: post
-title: '1999: my first Internet connection, over dial-up'
-title_es: '1999: mi primera conexión a Internet, por dial-up'
+title: '1999: my first Internet connection with SuSE Linux'
+title_es: '1999: mi primera conexión a Internet con SuSE Linux'
 date: '1999-07-15 12:00:00 -0300'
 categories: linux
 tags: [linux, suse, kde, dialup, modem]
