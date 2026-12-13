@@ -3,6 +3,16 @@ author: Daniel Tinivella
 description: >-
   Daniel Tinivella. Software engineer focused on Elixir/Phoenix, Linux and FreeBSD.
 url: "https://danieltinivella.dev"
+baseurl: ""
+repository: Tinix/tinix.github.io
+timezone: UTC
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: google03f55790f1cbd5fe.html
+    values:
+      sitemap: false
 markdown: kramdown
 kramdown:
   input: GFM
