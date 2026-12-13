@@ -38,7 +38,7 @@
 <main>
 {{ content }}
 </main>
-<footer><span>&copy; 2000 - {{ site.time | date: "%Y" }} {{ site.author }}</span><a rel="license" href="https://creativecommons.org/licenses/by/4.0/"><img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="Creative Commons Attribution 4.0 (CC BY 4.0)" width="88" height="31" style="display:block"></a><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><a href="/feed.xml">RSS</a><a href="mailto:hello@tinixtech.com">Email</a><a href="#">Back to top</a></footer>
+<footer><span>&copy; 2000 - {{ site.time | date: "%Y" }} {{ site.author }}</span><span style="display:flex;align-items:center;gap:10px">Published under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/"><img src="https://licensebuttons.net/l/by/4.0/88x31.png" alt="Creative Commons Attribution 4.0 (CC BY 4.0)" width="88" height="31" style="display:block"></a></span><a href="/feed.xml">RSS</a><a href="mailto:hello@tinixtech.com">Email</a><a href="#">Back to top</a></footer>
 {% if page.bilingual %}<script src="/assets/lang.js"></script>{% endif %}
 {% include statcounter.html %}
 {% include yandex.html %}
