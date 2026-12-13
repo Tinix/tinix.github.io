@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: What is attr_accessor in Rails?
 layout: post
 date: '2018-01-29 20:15:02'

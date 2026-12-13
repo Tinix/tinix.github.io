@@ -4,7 +4,7 @@ title: 'FaMAF and Haskell'
 title_es: 'FaMAF y Haskell'
 date: '2008-04-15 12:00:00 -0300'
 categories: haskell
-tags: [haskell, famaf, functional, datastructures]
+tags: [haskell, famaf, functional, datastructures, python, c]
 excerpt: "In 2008 I started Computer Science at FaMAF, and we built a dictionary in Haskell."
 bilingual: true
 retro: true

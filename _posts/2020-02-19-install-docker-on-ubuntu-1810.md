@@ -1,4 +1,5 @@
 ---
+tags: [linux, ubuntu, docker]
 title: Install Docker on Ubuntu 18.10
 layout: post
 date: '2020-02-19 00:22:50'

@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: 'Ruby for Rails: Blocks'
 layout: post
 date: '2018-01-30 12:06:31'

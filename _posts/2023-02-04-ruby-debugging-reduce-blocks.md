@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: Ruby Debugging Reduce Blocks
 layout: post
 date: '2023-02-04 13:09:45'

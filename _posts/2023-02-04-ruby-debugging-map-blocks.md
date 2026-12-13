@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: Ruby Debugging Map Blocks
 layout: post
 date: '2023-02-04 13:05:04'

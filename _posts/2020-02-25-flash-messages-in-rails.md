@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: Flash Messages in Rails
 layout: post
 date: '2020-02-25 00:35:08'

@@ -1,4 +1,5 @@
 ---
+tags: [ruby, rails]
 title: Creating a random string on Rails
 layout: post
 date: '2017-09-26 00:49:08'

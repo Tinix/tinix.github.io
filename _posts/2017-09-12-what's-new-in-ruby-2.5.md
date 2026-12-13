@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: What's new in Ruby 2.5?
 layout: post
 date: '2017-10-12 09:27:58'

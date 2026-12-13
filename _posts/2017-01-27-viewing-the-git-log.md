@@ -1,4 +1,5 @@
 ---
+tags: [git]
 layout: post
 title:  "Viewing the Git log"
 date:   2017-01-27 11:52:19 -0300

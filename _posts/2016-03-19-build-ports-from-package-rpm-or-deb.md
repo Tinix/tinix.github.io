@@ -1,4 +1,5 @@
 ---
+tags: [freebsd, linux, ports]
 layout: post
 title: Build ports from package rpm or deb
 dat: 2016-03-19 12:07:27 -0300

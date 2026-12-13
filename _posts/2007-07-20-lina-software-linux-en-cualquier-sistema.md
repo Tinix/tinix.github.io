@@ -4,7 +4,7 @@ title: 'LINA: running Linux software on any operating system'
 title_es: 'LINA: ejecutar software Linux en cualquier sistema operativo'
 date: '2007-07-20 02:49:11 -0300'
 categories: linux
-tags: [linux, opensource]
+tags: [linux, opensource, lina]
 archive: true
 comments: true
 bilingual: true

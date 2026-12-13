@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: Ruby Select
 layout: post
 date: '2023-02-01 20:29:35'

@@ -1,4 +1,5 @@
 ---
+tags: [emacs, freebsd]
 layout: post
 title: Install and config neotree on Emacs
 dat: 2016-03-29 17:23:07 -0300

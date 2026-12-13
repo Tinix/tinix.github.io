@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 image: /images/ruby.png
 title: Ruby Debugging Select Blocks
 layout: post

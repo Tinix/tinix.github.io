@@ -4,7 +4,7 @@ title: 'Netsukuku: an anarchic internet'
 title_es: 'Netsukuku: una internet anárquica'
 date: '2007-09-15 17:25:44 -0300'
 categories: linux
-tags: [networking, p2p]
+tags: [networking, p2p, linux]
 archive: true
 comments: true
 bilingual: true

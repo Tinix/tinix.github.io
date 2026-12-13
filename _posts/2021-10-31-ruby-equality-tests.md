@@ -1,4 +1,5 @@
 ---
+tags: [ruby]
 title: Ruby Equality tests
 layout: post
 date: '2021-10-31 19:21:59'

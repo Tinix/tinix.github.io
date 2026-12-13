@@ -1,4 +1,5 @@
 ---
+tags: [rust]
 image: /images/rust_terminal.png
 title: What is lifetime in Rust
 layout: post
