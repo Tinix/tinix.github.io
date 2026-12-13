@@ -24,7 +24,7 @@ end
 {% endhighlight %}
 
 A slightly less trivial example selects even numbers (i.e., where the
-predicate is **element % 2 == 0 ** ) from the original set of [1,2,3,4,5]:
+predicate is **element % 2 == 0** ) from the original set of [1,2,3,4,5]:
 
 {% highlight ruby %}
 [1,2,3,4,5].select do |element|
