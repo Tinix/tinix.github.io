@@ -4,7 +4,7 @@ title: 'Zyphor has a website: this is its syntax'
 date: '2026-12-13 14:00:00 -0300'
 categories: zig
 tags: [zyphor, zig, language-design, microcontrollers, opensource]
-image: /images/zyphor-wordmark.png
+image: /images/zyphor-cover.png
 excerpt: "A language for microcontrollers, scripts and servers, written in Zig. Modules, structs and the console: how Zyphor code will read."
 comments: true
 share_image: /images/zyphor-site.png
