@@ -68,3 +68,4 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px
 .tags a{color:inherit}.tags a:hover{color:var(--accent)}
 .cloud{gap:10px}.cloud li{font-size:16px}.cloud span{opacity:.6;font-size:13px}
 section[id]{scroll-margin-top:24px}
+.article>.tags{margin:32px 0}
