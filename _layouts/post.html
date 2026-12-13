@@ -4,12 +4,12 @@ layout: default
 <article class="article">
 {% if page.title_es %}<h1><span data-i18n="en">{{ page.title | escape }}</span><span data-i18n="es">{{ page.title_es | escape }}</span></h1>{% else %}<h1>{{ page.title | escape }}</h1>{% endif %}
 <p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>
-{% if page.tags.size > 0 %}<ul class="tags">{% for t in page.tags %}<li><a href="/tags/#{{ t | slugify }}">#{{ t }}</a></li>{% endfor %}</ul>{% endif %}
 {% if page.image %}<img class="lead" src="{{ page.image }}" alt="">{% endif %}
 {% if page.archive %}{% if page.original_lang == "it" %}<p class="meta"><span data-i18n="en">From my old blog, The Flesh Resources. Translated from Italian.</span><span data-i18n="es">De mi blog viejo, The Flesh Resources. Traducido del italiano.</span></p>{% else %}<p class="meta"><span data-i18n="en">From my old blog, The Flesh Resources. Lightly edited.</span><span data-i18n="es">De mi blog viejo, The Flesh Resources. Con retoques menores.</span></p>{% endif %}{% endif %}
 {% if page.advogato %}<p class="meta">{% if page.weblog %}<span data-i18n="en">From my old weblog, also posted on <a href="{{ page.advogato }}">Advogato</a> on October 7, 2008. Lightly edited.</span><span data-i18n="es">De mi weblog viejo, publicado también en <a href="{{ page.advogato }}">Advogato</a> el 7 de octubre de 2008. Con retoques menores.</span>{% else %}<span data-i18n="en">Originally posted on <a href="{{ page.advogato }}">Advogato</a>, by Daniel Tinivella. Lightly edited.</span><span data-i18n="es">Publicado originalmente en <a href="{{ page.advogato }}">Advogato</a>, por Daniel Tinivella. Con retoques menores.</span>{% endif %}</p>{% endif %}
 {% if page.weblog and page.advogato == nil %}<p class="meta"><span data-i18n="en">From my old weblog, by Daniel Tinivella. Lightly edited.</span><span data-i18n="es">De mi weblog viejo, por Daniel Tinivella. Con retoques menores.</span></p>{% endif %}
 {% if page.retro %}<p class="meta"><span data-i18n="en">Looking back: written in 2026.</span><span data-i18n="es">Mirando atrás: escrito en 2026.</span></p>{% endif %}
 {{ content }}
+{% if page.tags.size > 0 %}<ul class="tags">{% for t in page.tags %}<li><a href="/tags/#{{ t | slugify }}">#{{ t }}</a></li>{% endfor %}</ul>{% endif %}
 {% include comments.html %}
 </article>
