@@ -19,3 +19,6 @@ kramdown:
 highlighter: rouge
 exclude: [Gemfile, Gemfile.lock, README.md, vendor]
 theme: null
+# jekyll-admin fails to load without this section
+jekyll_admin:
+  hidden_links: []

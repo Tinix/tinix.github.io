@@ -25,3 +25,6 @@ Serve the site at <http://localhost:4000>:
 ## Writing
 
 New posts go in `_posts/YEAR-MONTH-DAY-title.md`.
+
+While the server is running, <http://localhost:4000/admin> offers a visual editor
+(local only). It writes files to disk; publishing still needs a commit and push.
