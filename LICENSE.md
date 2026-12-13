@@ -1,6 +1,6 @@
 # License
 
-Copyright (c) 2003-2026 Daniel Tinivella
+Copyright (c) 2000-2026 Daniel Tinivella
 
 ## Posts
 
