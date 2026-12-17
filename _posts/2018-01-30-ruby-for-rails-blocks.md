@@ -43,7 +43,7 @@ Post.all.each do |post|
 end
 {% endhighlight %}
 
-Say you have a Post model with a title. When you call  <strong style="color: #C00;">each</strong>  on  <strong style="color: #C00;">Post.all</strong> , you iterate on each of those posts and the value is assigned to **post **which is inside  `||` . Since <strong style="color: #C00;">post</strong>  is a Post object, you can call  <strong style="color: #C00;">post.title</strong>  inside the block.
+Say you have a Post model with a title. When you call  <strong style="color: #C00;">each</strong>  on  <strong style="color: #C00;">Post.all</strong> , you iterate on each of those posts and the value is assigned to **post** which is inside  `||` . Since <strong style="color: #C00;">post</strong>  is a Post object, you can call  <strong style="color: #C00;">post.title</strong>  inside the block.
 
 The examples so far show that blocks can be used to iterate through some objects. But the iteration is a by product of the <strong style="color: #C00;">each</strong> method. Blocks aren't just for iteration. Here's another common code in Rails.
 
@@ -62,4 +62,4 @@ All the fields inside the block are captured and displayed inside the HTML <stro
 
 These are just a few examples of blocks. You'll see more when writing Rails code. So don't get blocked out when coding!
 
-I'd like this... original post by [https://www.engineyard.com/blog/ruby-for-rails-blocks](https://www.engineyard.com/blog/ruby-for-rails-blocks)
+I'd like this... original post on the Engine Yard blog.

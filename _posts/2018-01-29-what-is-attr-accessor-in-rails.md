@@ -13,7 +13,7 @@ attr_accessor is used to **define an attribute for object of Model which is not 
 
 attr_accessor creates two methods i.e. getter method and setter method.
 
-**getter method **- it is used to retrieve value of the attribute
+**getter method** - it is used to retrieve value of the attribute
 
 **setter method** - it is used to set value to the attribute
 
