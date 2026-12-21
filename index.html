@@ -5,14 +5,14 @@ layout: default
 <div>
 <h1>Hi folks 👋, I'm {{ site.author }}.</h1>
 <p>Also known as Tinix. I build software with Elixir and run Linux and FreeBSD servers. This is where I write down what I learn.</p>
-<p class="actions"><a class="button" href="https://tinixtech.com/">Work with me</a><a class="button ghost" href="#posts">Read the blog</a></p>
 </div>
 <img class="avatar" src="/images/tinix1.jpg" alt="{{ site.author }}">
 </section>
+<h2 id="recent">Recent Articles</h2>
 <section class="cards" aria-label="Featured posts">
 {% for post in site.posts limit:3 %}{% include card.html post=post %}{% endfor %}
 </section>
-<h2 id="posts">All Articles</h2>
+<h2 id="posts">All Publications</h2>
 <div class="list">
 {% for post in site.posts offset:3 %}<a class="row" href="{{ post.url }}"><span>{{ post.title }}</span><time>{{ post.date | date: "%b %-d, %Y" }}</time></a>
 {% endfor %}

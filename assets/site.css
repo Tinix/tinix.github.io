@@ -7,6 +7,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:Figtree,system-u
 a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 h1,h2,h3{line-height:1.15;letter-spacing:-.015em}
+.card h3{font-family:Graduate,Georgia,serif;font-weight:400;text-transform:lowercase;letter-spacing:.02em}
 .top,main,footer{width:min(1240px,100% - 40px);margin:0 auto}
 .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
 .brand{font-weight:800;font-size:22px}
@@ -75,3 +76,4 @@ section[id]{scroll-margin-top:24px}
 .top nav a.social[aria-label="X"] svg { width: 17px; height: 17px; }
 .top nav a.social[aria-label="GitHub"] svg { width: 23px; height: 23px; }
 .top nav a.social[aria-label="LinkedIn"] svg { width: 20px; height: 20px; }
+main>h2::before{content:'';display:inline-block;width:48px;height:30px;margin-right:12px;vertical-align:-3px;background:url(/assets/badge.svg) no-repeat center/contain}
