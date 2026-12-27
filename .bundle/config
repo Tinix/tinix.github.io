@@ -1,0 +1,2 @@
+---
+BUNDLE_BUILD__NOKOGIRI: "--with-cflags=-Wno-default-const-init-field-unsafe"
